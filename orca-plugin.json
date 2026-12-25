@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "omega-theme",
+  "name": "Omega Theme",
+  "version": "1.0.0",
+  "description": "Glass themes for Orca, dark and light: folded blue light behind your terminals and chats, with matching terminal colors and file icons.",
+  "author": {
+    "name": "Hamntood",
+    "url": "https://github.com/Hamntood"
+  },
+  "repository": "https://github.com/Hamntood/Omega-Theme",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.253"
+  },
+  "execution": "data",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.jpg",
+    "alt": "Two Orca windows, Omega Dark Aurora in front of Omega Light Aurora, over folded blue light"
+  },
+  "screenshots": [
+    {
+      "path": "images/shot-chat-dark.jpg",
+      "alt": "An agent chat and the file tree in Orca with the Omega Dark Aurora theme",
+      "caption": "Omega Dark Aurora"
+    },
+    {
+      "path": "images/shot-chat-light.jpg",
+      "alt": "An agent chat and the file tree in Orca with the Omega Light Aurora theme",
+      "caption": "Omega Light Aurora"
+    },
+    {
+      "path": "images/shot-terminal-dark.jpg",
+      "alt": "A terminal in Orca with a test run and a Git diff in the Omega Dark palette",
+      "caption": "Omega Dark terminal colors"
+    },
+    {
+      "path": "images/shot-terminal-light.jpg",
+      "alt": "A terminal in Orca with a test run and a Git diff in the Omega Light palette",
+      "caption": "Omega Light terminal colors"
+    }
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "omega-dark-aurora",
+        "title": "Omega Dark Aurora",
+        "path": "themes/omega-dark-aurora.json"
+      },
+      {
+        "id": "omega-light-aurora",
+        "title": "Omega Light Aurora",
+        "path": "themes/omega-light-aurora.json"
+      },
+      {
+        "id": "omega-dark",
+        "title": "Omega Dark",
+        "path": "themes/omega-dark.json"
+      },
+      {
+        "id": "omega-light",
+        "title": "Omega Light",
+        "path": "themes/omega-light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "omega-dark",
+        "title": "Omega Dark",
+        "path": "terminal/omega-dark.json"
+      },
+      {
+        "id": "omega-light",
+        "title": "Omega Light",
+        "path": "terminal/omega-light.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "omega-files",
+        "title": "Omega Files",
+        "path": "icons.json"
+      }
+    ]
+  }
+}

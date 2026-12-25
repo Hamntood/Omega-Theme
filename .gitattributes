@@ -1,0 +1,2 @@
+# Orca pins each release to a hash of its exact bytes, so line endings must never change on checkout.
+* -text
